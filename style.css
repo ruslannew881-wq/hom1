@@ -1,0 +1,36 @@
+.h1{
+text-align: center;
+color: rgb(221, 221, 74);
+}
+.div{
+    background-color: rgb(51, 124, 173);
+    width: 100%;
+    height: 1200px;
+}
+.dib{
+    text-align: center;
+}
+table{
+    border-collapse: collapse;
+    color: yellow;
+    width: 900px;
+    height: 50px;
+}
+th{
+    border: 2px solid black;
+
+}
+.h2{
+    text-align: center;
+}
+input{
+    width: 800px;
+    height: 50px;
+    border-radius: 10px;
+}
+button{
+    width:700px ;
+    height: 50px;
+    background-color: yellow;
+    border-radius: 10px;
+}
